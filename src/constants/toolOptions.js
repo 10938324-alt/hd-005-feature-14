@@ -27,7 +27,9 @@ export const INITIAL_TOOLS = [
     ownerName: '王建国',
     shareCount: 12,
     borrowerReviews: [
-      { id: 'br-1', rating: 5, text: '沟通准时，工具归还干净。', reviewer: '王建国', createdAt: '2026-05-18' }
+      { id: 'br-1', rating: 5, text: '沟通准时，工具归还干净。', reviewer: '王建国', borrowerName: '李女士', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-05-18' },
+      { id: 'br-2', rating: 4, text: '归还稍微晚了半天，但工具状态良好。', reviewer: '王建国', borrowerName: '陈先生', returnedOnTime: false, toolConditionGood: true, createdAt: '2026-06-02' },
+      { id: 'br-3', rating: 5, text: '非常守时，工具完好无损。', reviewer: '王建国', borrowerName: '周阿姨', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-06-10' }
     ],
     ownerReviews: [
       { id: 'or-1', rating: 5, text: '电钻很稳，钻墙效率高。', reviewer: '李女士', createdAt: '2026-05-12' },
@@ -48,7 +50,12 @@ export const INITIAL_TOOLS = [
     status: '已借出',
     ownerName: '赵敏',
     shareCount: 18,
-    borrowerReviews: [],
+    borrowerReviews: [
+      { id: 'br-4', rating: 5, text: '按时归还，梯子干净整洁。', reviewer: '赵敏', borrowerName: '李女士', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-04-22' },
+      { id: 'br-5', rating: 3, text: '归还延迟，有轻微划痕。', reviewer: '赵敏', borrowerName: '吴先生', returnedOnTime: false, toolConditionGood: false, createdAt: '2026-05-08' },
+      { id: 'br-6', rating: 4, text: '准时，整体不错。', reviewer: '赵敏', borrowerName: '郑女士', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-05-20' },
+      { id: 'br-7', rating: 5, text: '非常好的借用者。', reviewer: '赵敏', borrowerName: '李女士', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-06-05' }
+    ],
     ownerReviews: [
       { id: 'or-3', rating: 5, text: '梯子很稳，搬运也方便。', reviewer: '周阿姨', createdAt: '2026-04-20' },
       { id: 'or-4', rating: 5, text: '邻里共享很省心。', reviewer: '刘先生', createdAt: '2026-05-06' }
@@ -68,7 +75,10 @@ export const INITIAL_TOOLS = [
     status: '可借用',
     ownerName: '林晨',
     shareCount: 9,
-    borrowerReviews: [],
+    borrowerReviews: [
+      { id: 'br-8', rating: 2, text: '归还延迟两天，遥控器丢失。', reviewer: '林晨', borrowerName: '吴先生', returnedOnTime: false, toolConditionGood: false, createdAt: '2026-04-15' },
+      { id: 'br-9', rating: 4, text: '准时归还，稍有灰尘。', reviewer: '林晨', borrowerName: '陈先生', returnedOnTime: true, toolConditionGood: true, createdAt: '2026-05-28' }
+    ],
     ownerReviews: [
       { id: 'or-5', rating: 4, text: '画面清楚，适合家庭观影。', reviewer: '孙先生', createdAt: '2026-05-25' }
     ],

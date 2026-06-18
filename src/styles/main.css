@@ -523,3 +523,265 @@ dd {
     grid-template-columns: 1fr;
   }
 }
+
+.borrower-fields .full-width {
+  grid-column: 1 / -1;
+}
+
+.review-checks {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #435148;
+  cursor: pointer;
+}
+
+.check-item input {
+  width: auto;
+  margin: 0;
+  cursor: pointer;
+}
+
+.sub-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #65756c;
+}
+
+.borrower-reputation-overview {
+  display: grid;
+  gap: 10px;
+  margin: 6px 0 12px;
+}
+
+.borrower-card {
+  border: 1px solid rgba(36, 70, 60, 0.14);
+  border-radius: 8px;
+  padding: 12px;
+  background: linear-gradient(180deg, #f8fcf9, #ffffff);
+  transition: all 0.25s ease;
+}
+
+.borrower-card.declining-alert {
+  border-color: #e07856;
+  background: linear-gradient(180deg, #fff5f0, #ffffff);
+  box-shadow: 0 0 0 2px rgba(224, 120, 86, 0.12);
+}
+
+.borrower-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.borrower-name-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.borrower-name-block strong {
+  font-size: 15px;
+  color: #17211b;
+}
+
+.decline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #ffffff;
+  background: #e07856;
+  animation: pulse-warning 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse-warning {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(224, 120, 86, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(224, 120, 86, 0);
+  }
+}
+
+.reputation-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  border-radius: 8px;
+  padding: 6px 10px;
+  gap: 1px;
+}
+
+.reputation-score .score-num {
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.reputation-score .score-label {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.level-excellent {
+  background: linear-gradient(135deg, #2d6a56, #3e8a74);
+  color: #ffffff;
+}
+
+.level-good {
+  background: linear-gradient(135deg, #3e6d64, #5a8f86);
+  color: #ffffff;
+}
+
+.level-normal {
+  background: linear-gradient(135deg, #c08a3e, #d8a85e);
+  color: #ffffff;
+}
+
+.level-warning {
+  background: linear-gradient(135deg, #b95a3c, #d87856);
+  color: #ffffff;
+}
+
+.level-none {
+  background: #e1e8e3;
+  color: #65756c;
+}
+
+.reputation-trend {
+  display: grid;
+  gap: 8px;
+}
+
+.trend-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #65756c;
+}
+
+.trend-count {
+  color: #8a7b5f;
+}
+
+.trend-bars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  align-items: end;
+  height: 90px;
+  padding: 4px 2px 0;
+  border-bottom: 1px solid #dde5e0;
+}
+
+.trend-bar-item {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 6px;
+  height: 100%;
+}
+
+.bar-wrapper {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 60px;
+}
+
+.bar-fill {
+  width: 60%;
+  min-height: 6px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, #5a8f86, #3e6d64);
+  transition: height 0.4s ease;
+}
+
+.bar-fill.bar-declining {
+  background: linear-gradient(180deg, #e07856, #b95a3c);
+}
+
+.bar-fill.bar-none {
+  width: 40%;
+  min-height: 6px;
+  background: repeating-linear-gradient(
+    45deg,
+    #dde5e0,
+    #dde5e0 4px,
+    #e8eff0 4px,
+    #e8eff0 8px
+  );
+  opacity: 0.8;
+}
+
+.bar-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.bar-label small {
+  font-size: 11px;
+  color: #8a978f;
+}
+
+.bar-label b {
+  font-size: 12px;
+  color: #3e4f45;
+}
+
+.borrower-review-item .review-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.review-tags {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tag-ok {
+  background: #e2f0e7;
+  color: #2d6a56;
+}
+
+.tag-bad {
+  background: #fbe2d8;
+  color: #a04a2c;
+}
+
+.borrower-review-item small b {
+  color: #3e4f45;
+}

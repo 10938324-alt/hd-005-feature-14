@@ -17,7 +17,8 @@ const {
   updateStatus,
   addReview,
   clearFilters,
-  restoreDemoData
+  restoreDemoData,
+  getBorrowerReputation
 } = useToolBoard();
 
 function handleReview(target, review) {
@@ -68,6 +69,7 @@ function handleReview(target, review) {
 
       <ToolDetail
         :tool="selectedTool"
+        :get-borrower-reputation="getBorrowerReputation"
         @status-change="updateStatus(selectedTool.id, $event)"
         @review="handleReview"
       />
